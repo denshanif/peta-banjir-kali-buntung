@@ -1,0 +1,131 @@
+{
+  "generated_at_utc": "2026-12-24T03:07:39Z",
+  "gee_project_id": "lulc-ikn",
+  "aoi_source": "GeoJSON (data/aoi_kali_buntung.geojson)",
+  "aoi_total_area_ha": 7889.692,
+  "permanent_water_area_ha": 10.403,
+  "flood_area_raw_ha": 78.151,
+  "flood_area_final_ha": 73.13,
+  "flood_percentage_of_aoi": 0.93,
+  "flood_polygon_count": 49,
+  "selected_orbit": "DESCENDING (AUTO)",
+  "dates": {
+    "pre_event_start": "2026-08-01",
+    "pre_event_end": "2026-10-31",
+    "during_event_start": "2026-12-01",
+    "during_event_end": "2026-12-24"
+  },
+  "parameters": {
+    "polarization": "VH",
+    "instrument_mode": "IW",
+    "resolution_m": 10,
+    "speckle_radius_m": 50.0,
+    "change_method": "diff_db",
+    "diff_db_threshold": -3.0,
+    "ratio_threshold": 1.25,
+    "max_flood_vh_db": -17.5,
+    "gsw_seasonality_min": 5,
+    "gsw_occurrence_min": 80,
+    "min_connected_pixels": 8,
+    "dem_dataset": "COPERNICUS/DEM/GLO30",
+    "max_slope_deg": 5.0
+  },
+  "scenes": {
+    "pre_event_count": 7,
+    "during_event_count": 2,
+    "pre_event_scenes": [
+      {
+        "id": "S1D_IW_GRDH_1SDV_20260810T220849_20260810T220914_004069_0076A8_D69B",
+        "datetime_utc": "2026-08-10 22:08 UTC",
+        "datetime_wib": "2026-08-11 05:08 WIB",
+        "orbit": "DESCENDING"
+      },
+      {
+        "id": "S1D_IW_GRDH_1SDV_20260822T220849_20260822T220914_004244_007CC5_D7C2",
+        "datetime_utc": "2026-08-22 22:08 UTC",
+        "datetime_wib": "2026-08-23 05:08 WIB",
+        "orbit": "DESCENDING"
+      },
+      {
+        "id": "S1D_IW_GRDH_1SDV_20260903T220850_20260903T220915_004419_0082EC_BA56",
+        "datetime_utc": "2026-09-03 22:08 UTC",
+        "datetime_wib": "2026-09-04 05:08 WIB",
+        "orbit": "DESCENDING"
+      },
+      {
+        "id": "S1D_IW_GRDH_1SDV_20260915T220850_20260915T220915_004594_0088F5_C976",
+        "datetime_utc": "2026-09-15 22:08 UTC",
+        "datetime_wib": "2026-09-16 05:08 WIB",
+        "orbit": "DESCENDING"
+      },
+      {
+        "id": "S1D_IW_GRDH_1SDV_20260927T220850_20260927T220915_004769_008EFE_513B",
+        "datetime_utc": "2026-09-27 22:08 UTC",
+        "datetime_wib": "2026-09-28 05:08 WIB",
+        "orbit": "DESCENDING"
+      },
+      {
+        "id": "S1D_IW_GRDH_1SDV_20261009T220850_20261009T220915_004944_009524_B4FD",
+        "datetime_utc": "2026-10-09 22:08 UTC",
+        "datetime_wib": "2026-10-10 05:08 WIB",
+        "orbit": "DESCENDING"
+      },
+      {
+        "id": "S1D_IW_GRDH_1SDV_20261021T220850_20261021T220915_005119_009B2A_8BB0",
+        "datetime_utc": "2026-10-21 22:08 UTC",
+        "datetime_wib": "2026-10-22 05:08 WIB",
+        "orbit": "DESCENDING"
+      }
+    ],
+    "during_event_scenes": [
+      {
+        "id": "S1D_IW_GRDH_1SDV_20261208T220849_20261208T220914_005819_00B358_BE11",
+        "datetime_utc": "2026-12-08 22:08 UTC",
+        "datetime_wib": "2026-12-09 05:08 WIB",
+        "orbit": "DESCENDING"
+      },
+      {
+        "id": "S1D_IW_GRDH_1SDV_20261220T220848_20261220T220913_005994_00B969_E792",
+        "datetime_utc": "2026-12-20 22:08 UTC",
+        "datetime_wib": "2026-12-21 05:08 WIB",
+        "orbit": "DESCENDING"
+      }
+    ]
+  },
+  "subzones": [
+    {
+      "zone_id": "hulu_taman",
+      "zone_name": "Hulu - Koridor Taman (Trosobo - Bringinbendo - Sepanjang)",
+      "landuse_dominant": "Permukiman, Industri & Sawah Campuran",
+      "zone_area_ha": 2354.404,
+      "permanent_water_ha": 3.466,
+      "flood_area_ha": 34.683,
+      "flood_pct": 1.47
+    },
+    {
+      "zone_id": "tengah_waru",
+      "zone_name": "Tengah - Koridor Waru (Medaeng - Bungurasih - Pepelegi - Tropodo)",
+      "landuse_dominant": "Permukiman Padat Perkotaan & Komersial",
+      "zone_area_ha": 2832.646,
+      "permanent_water_ha": 0.621,
+      "flood_area_ha": 24.642,
+      "flood_pct": 0.87
+    },
+    {
+      "zone_id": "hilir_tambak_pesisir",
+      "zone_name": "Hilir - Koridor Tambakrejo - Tambaksumur - Tambakoso - Muara",
+      "landuse_dominant": "Tambak Budidaya, Perumahan Baru & Pesisir",
+      "zone_area_ha": 2702.642,
+      "permanent_water_ha": 6.316,
+      "flood_area_ha": 13.804,
+      "flood_pct": 0.51
+    }
+  ],
+  "outputs": {
+    "flood_geojson": "/home/antigravity/kali-buntung-flood-s1/output/flood_polygons_kali_buntung.geojson",
+    "flood_geotiff": "/home/antigravity/kali-buntung-flood-s1/output/flood_mask_kali_buntung.tif",
+    "summary_json": "/home/antigravity/kali-buntung-flood-s1/output/flood_summary.json",
+    "summary_csv": "/home/antigravity/kali-buntung-flood-s1/output/flood_summary.csv",
+    "stats_plot": "/home/antigravity/kali-buntung-flood-s1/output/flood_statistics.png"
+  }
+}
